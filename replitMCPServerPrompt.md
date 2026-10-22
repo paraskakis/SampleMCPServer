@@ -1,3 +1,5 @@
+# Obsolete - use https://github.com/paraskakis/SampleMCPServer/blob/main/ReplitMCPServer-latest-prompt.md instead
+
 Build an MCP (Model Context Protocol) server with the following specifications:
 
 1. **Transport:** Use the Streamable HTTP transport from `@modelcontextprotocol/sdk/server/streamableHttp.js` (NOT SSE - that's deprecated as of March 2025)
