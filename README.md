@@ -13,3 +13,5 @@ A simple Task Manager MCP Server built as a hands-on exercise for the [Build Wha
 7. Run Evals in [MCPJam](https://app.mcpjam.com/)
 
 **NOTICE:** No auth, persistence, rate limiting - beware, susceptible to prompt injection - for testing purposes only
+
+You can and should prompt Replit to add OAuth, a database, and rate limiting after your initial deployment and tests.
