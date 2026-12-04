@@ -20,7 +20,7 @@ Build a minimal MCP server in Next.js (App Router) from the attached requirement
 - Give every parameter a full `.describe()` text based on the file.
 - If the file has the server assign ids, the server generates them. Never accept them as input.
 - Enforce any rule written in the descriptions with zod refinements (for example "at least one of X or Y must be provided").
-- Set the annotations (`readOnlyHint`, `destructiveHin`t, `idempotentHint`, `openWorldHint`) exactly as the file specifies. If a tool's annotations are missing, set all four from what the tool does. Read-only tools set destructive and idempotent to false.
+- Set the annotations (`readOnlyHint`, `destructiveHint`, `idempotentHint`, `openWorldHint`) exactly as the file specifies. If a tool's annotations are missing, set all four from what the tool does. Read-only tools set destructive and idempotent to false.
 
 # Tool behavior
 
