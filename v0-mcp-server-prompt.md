@@ -31,14 +31,14 @@ Build a minimal MCP server in Next.js (App Router) from the attached requirement
 
 # Spec compliance
 
-- Wrap the MCP handler so that if an Origin header is present and not trusted, it returns HTTP 403 with `{ jsonrpc: "2.0", error: { code: -32600, message } }`.
+- Wrap the MCP handler so that if an `Origin` header is present and not trusted, it returns HTTP 403 with `{ jsonrpc: "2.0", error: { code: -32600, message } }`.
 - Trusted origins are the server's public origin (`getPublicOrigin` from mcp-handler) and the request URL's origin.
-- Let requests without an Origin header through.
+- Let requests without an `Origin` header through.
 
 # Home page
 
 - One simple page showing the server name and description, the full endpoint URL with a copy button, and a list of the tools.
-- Build the endpoint URL from the `x-forwarded-host / host` and `x-forwarded-proto` headers.
+- Build the endpoint URL from the `x-forwarded-host` / `host` and `x-forwarded-proto` headers.
 - Set the page metadata from the server name and description.
 
 # Verification
