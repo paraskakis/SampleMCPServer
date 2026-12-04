@@ -14,6 +14,7 @@ No extra features beyond the requirements file.
 # Match the requirements file exactly
 
 Copy the server name, description, and each tool's name, title and description word for word. Set serverInfo from the server name, with version 1.0.0.
+Pass the server description as the server's instructions option so clients receive it during initialization.
 Define each parameter with the type, required/optional status and default the file gives.
 Use z.enum wherever the file lists allowed values.
 Give every parameter a full .describe() text based on the file.
