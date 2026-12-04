@@ -40,6 +40,9 @@ Let requests without an Origin header through.
 One simple page showing the server name and description, the full endpoint URL with a copy button, and a list of the tools.
 Build the endpoint URL from the x-forwarded-host / host and x-forwarded-proto headers.
 Set the page metadata from the server name and description.
+
+# Verification
+
 Before finishing, call the endpoint locally and check that:
 
 - initialize succeeds.
