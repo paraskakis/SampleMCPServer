@@ -53,7 +53,7 @@ Use this tool to retrieve and display tasks from the task list. Returns matching
 - Set `readOnlyHint` to `true`
 - Set `destructiveHint` to `false`
 - Set `openWorldHint` to `false`
-- Set `idempotentHint` to `true`
+- Set `idempotentHint` to `false`
 
 ### 2. Create a task
 #### Name:
