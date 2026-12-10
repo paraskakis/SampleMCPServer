@@ -30,7 +30,8 @@ How the two parts divide:
 - Start every parameter's `.describe()` text with everything after the colon on its line, word for word. Add to it only what the **Limits** section asks for.
 - If the requirements have the server assign ids, the server generates them. Never accept them as input.
 - Enforce any rule written in a tool's `Description` with zod refinements (for example "at least one of X or Y must be provided").
-- Set the annotations (`readOnlyHint`, `destructiveHint`, `idempotentHint`, `openWorldHint`) exactly as each tool's `Metadata` heading specifies. If a tool has no `Metadata`, set all four from what the tool does. Read-only tools set destructive and idempotent to false.
+- Set the annotations (`readOnlyHint`, `destructiveHint`, `idempotentHint`, `openWorldHint`) to the exact four values under each tool's `Metadata` heading. Copy them even when a value looks wrong to you (for example a read-only tool with `idempotentHint` set to `false`): never correct or infer them.
+- Only if a tool has no `Metadata` heading, set all four from what the tool does. In that case read-only tools set destructive and idempotent to false.
 
 ## Tool behavior
 
@@ -65,8 +66,8 @@ How the two parts divide:
 
 ## Finish quickly
 
-- Before finishing, read **MCP Server Requirements** again and compare it, character by character, with the server description, every tool description and the start of every parameter description in your code. Fix any difference, including a single changed word or a moved sentence.
-- Run the type check and confirm the project builds.
+- Before finishing, read **MCP Server Requirements** again and compare it, character by character, with the server description, every tool description and the start of every parameter description in your code. Fix any difference, including a single changed word or a moved sentence. Then compare each tool's four annotation values with its `Metadata` heading and fix any that differ.
+- Run the type check only (`npx tsc --noEmit`). Do not run `next build`: it conflicts with the running dev server, and Publish builds the project anyway.
 - Make one `tools/list` request to the endpoint to confirm it returns the tools: a plain JSON-RPC POST with `Accept: application/json, text/event-stream`, no `initialize` call first and no `MCP-Protocol-Version` header. Run no other endpoint tests: no capacity test and no rate-limit test. I test the deployed server myself.
 - Load the home page once to confirm it renders. Do no other browser testing.
 - Do not record or attach a QA video or create a QA video report.
