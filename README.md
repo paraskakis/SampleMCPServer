@@ -6,7 +6,7 @@ A simple Task Manager MCP Server built as a hands-on exercise for the [Build Wha
 
 1. Open [Replit](https://replit.com) or [Vercel v0](https://v0.app/) and create a new project
 2. Paste the contents of the prompt for your platform into the chat: [v0-mcp-server-prompt.md](https://github.com/paraskakis/SampleMCPServer/blob/main/v0-mcp-server-prompt.md) or [ReplitMCPServer-latest-prompt.md](https://github.com/paraskakis/SampleMCPServer/blob/main/ReplitMCPServer-latest-prompt.md)
-3. Add [requirements.md](https://github.com/paraskakis/SampleMCPServer/blob/main/requirements.md): paste its contents after the prompt, or attach the file - you can modify it to suit your needs
+3. After the prompt, add the link to the requirements: `https://github.com/paraskakis/SampleMCPServer/blob/main/requirements.md` - if you modify the requirements, paste your version instead
 4. Let the agent build it for you (about 4 minutes on v0 in our tests)
 5. Hit Publish to get a public URL (optional)
 6. Verify in [MCP Debugger](https://mcpdebugger.dev/)
@@ -32,7 +32,7 @@ The limits make the server harder to abuse. They don't make it secure. The Repli
 The v0 prompt skips testing to keep the build short, so check the result yourself:
 
 1. **MCP Debugger** should report the negotiated protocol as `2026-07-28`. Our test builds were graded A.
-2. **Compare the descriptions with requirements.md.** v0 often changes a word or two in a tool or parameter description ("a task id" for "the task id"). If you find a difference, paste the exact text back and ask v0 to fix it.
+2. **Compare the descriptions with requirements.md.** In our tests v0 copied them exactly when given the link, and changed a word or two when the requirements were pasted ("a task id" for "the task id"). If you find a difference, paste the exact text back and ask v0 to fix it.
 3. **Try the limits**: a task name over 40 characters, or one containing `<` or `/`, should come back as an error that says what is allowed.
 4. **Check the annotations**: `get_tasks` should show `idempotentHint: false`. MCP Debugger flags it if v0 "corrects" it to true.
 

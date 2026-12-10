@@ -1,6 +1,6 @@
 # Build prompt
 
-Build a minimal MCP server in Next.js (App Router) from the **MCP Server Requirements** section, which is pasted or attached with this prompt. Read all of it first. Below, "the requirements" always means that section.
+Build a minimal MCP server in Next.js (App Router) from the **MCP Server Requirements** section, which is linked, pasted or attached with this prompt. Read all of it first. Below, "the requirements" always means that section.
 
 How the two parts divide:
 
